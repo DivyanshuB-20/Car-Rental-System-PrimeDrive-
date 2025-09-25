@@ -1,0 +1,39 @@
+68:14:11 Memory Pressure: Moderate
+68:14:21 Memory Pressure: Moderate
+68:14:31 Memory Pressure: Moderate
+68:14:36 Memory Pressure: Critical
+68:14:41 Memory Pressure: Moderate
+68:14:51 Memory Pressure: Moderate
+68:15:01 Memory Pressure: Moderate
+68:15:11 Memory Pressure: Moderate
+68:15:21 Memory Pressure: Moderate
+68:15:31 Memory Pressure: Moderate
+68:15:41 Memory Pressure: Moderate
+68:15:51 Memory Pressure: Moderate
+68:16:01 Memory Pressure: Moderate
+68:16:11 Memory Pressure: Critical
+68:16:16 Memory Pressure: Moderate
+68:16:26 Memory Pressure: Moderate
+68:16:34 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+68:16:35 Browser2 Close Tab2 at 0
+68:16:35 Tab2 WebContentsDestroyed
+68:16:36 Microsoft.UnloadController.TabStripEmpty
+68:16:36 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+68:16:36 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+68:16:36 Microsoft.Shutdown.OnWindowClosing
+68:16:36 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+68:16:36 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+68:16:36 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+68:16:36 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+68:16:36 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+68:16:36 Widget Closed: BrowserFrame
+68:16:37 Microsoft.Last_Browser_Removed
+68:16:39 Microsoft.Shutdown.ShutdownIfNoBrowsers
+68:16:39 Microsoft.Shutdown.SetTryingToQuit_Quitting
+68:16:39 Microsoft.Shutdown.NotifyAppTerminating
+68:16:39 Microsoft.Shutdown.OnAppExiting
+68:16:39 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura
+68:16:39 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura.NotificationUIManager_StartShutdown
+68:16:39 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura.CloseAllSecondaryWidgets
+68:16:42 Memory Pressure: Moderate
+68:16:44 Shutdown
